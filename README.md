@@ -144,4 +144,4 @@ The store is the folder the editor started in, or a folder you passed that is in
 
 Pictures, voice, one memory for every project on the machine, search by meaning, a website, an account, sync between computers. Those wait until the four tools are actually getting used.
 
-No network call. Unplugging the cable doesn't change save or search. There is no port to bind.
+No network call. There is no port to bind.
